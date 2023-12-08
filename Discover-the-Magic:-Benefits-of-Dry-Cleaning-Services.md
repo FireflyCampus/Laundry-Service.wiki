@@ -1,4 +1,3 @@
-![Dry Cleaning Services](https://fcl.in/)
 In our hectic lives, keeping our clothes fresh and pristine can be a challenge. Enter dry cleaning services – not just a luxury but a necessity that breathes new life into your wardrobe.
 
 **The Science Behind Dry Cleaning:**
